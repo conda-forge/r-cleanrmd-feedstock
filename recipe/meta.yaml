@@ -3,7 +3,7 @@
 
 package:
   name: r-cleanrmd
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 4efeec2af32f3ead9637d5837c94b13a94c2711c8b8c2754dfa8e8a1a46ea98f
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
